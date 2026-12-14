@@ -3,7 +3,7 @@
 
 package:
   name: r-vdiffr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8c4d013fc8ce0a207720290b6cdecbadea56a41f150eb7e5759cda49cb467118
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
